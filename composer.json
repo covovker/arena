@@ -1,0 +1,18 @@
+{
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "codeception/module-phpbrowser": "*",
+        "codeception/module-asserts": "*"
+    },
+    "require-dev": {
+        "codeception/codeception": "^5.3",
+        "codeception/assert-throws": "^1.5",
+        "codeception/module-rest": "^3.4"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "Dnd\\": "src/"
+        }
+    }
+}
